@@ -1,0 +1,13 @@
+Month,Average_Temperature_C,Rainfall_mm,Humidity_%
+January,16,74,67
+February,29,87,31
+March,38,116,89
+April,24,99,50
+May,20,103,62
+June,17,151,41
+July,38,130,87
+August,30,149,51
+September,16,52,73
+October,35,1,54
+November,28,87,78
+December,32,157,56
